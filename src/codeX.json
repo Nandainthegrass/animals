@@ -1,0 +1,252 @@
+{
+  "codes": {
+        "100": {
+          "name": "Continue",
+          "explanation": "The server has received the request headers and the client should proceed to send the request body. Used with Expect: 100-continue header to avoid sending large request bodies unnecessarily."
+        },
+        "101": {
+          "name": "Switching Protocols",
+          "explanation": "The requester has asked the server to switch protocols and the server has agreed to do so. Commonly used when upgrading to WebSocket connections from HTTP."
+        },
+        "102": {
+          "name": "Processing",
+          "explanation": "The server has received and is processing the request, but no response is available yet. This prevents the client from timing out and is used for long-running operations."
+        },
+        "103": {
+          "name": "Early Hints",
+          "explanation": "Used to return some response headers before final HTTP message. Allows the client to start preloading resources while the server prepares the full response."
+        },
+        "200": {
+          "name": "OK",
+          "explanation": "The request has succeeded and the response contains the requested data. This is the standard response for successful HTTP requests and the most common status code."
+        },
+        "201": {
+          "name": "Created",
+          "explanation": "The request has been fulfilled and resulted in a new resource being created. Typically returned after POST requests that successfully create new resources."
+        },
+        "202": {
+          "name": "Accepted",
+          "explanation": "The request has been accepted for processing, but the processing has not been completed. Used for asynchronous processing where the result isn't immediately available."
+        },
+        "203": {
+          "name": "Non-Authoritative Information",
+          "explanation": "The request was successful but the enclosed payload has been modified from the origin server's 200 OK response. Often used by proxies or caches when they modify the response."
+        },
+        "204": {
+          "name": "No Content",
+          "explanation": "The server successfully processed the request but is not returning any content. Commonly used for DELETE requests or when updating resources without returning new data."
+        },
+        "205": {
+          "name": "Reset Content",
+          "explanation": "The server successfully processed the request but is not returning any content and requires the client to reset the document view. Used to tell the client to clear a form after submission."
+        },
+        "206": {
+          "name": "Partial Content",
+          "explanation": "The server is delivering only part of the resource due to a range header sent by the client. Used for resumable downloads and video streaming where only portions of content are requested."
+        },
+        "207": {
+          "name": "Multi-Status",
+          "explanation": "The message body contains information about multiple resources in situations where multiple status codes might be appropriate. Used primarily in WebDAV operations."
+        },
+        "208": {
+          "name": "Already Reported",
+          "explanation": "Used inside a DAV propstat response element to avoid enumerating the internal members of multiple bindings. Prevents infinite loops in WebDAV operations."
+        },
+        "226": {
+          "name": "IM Used",
+          "explanation": "The server has fulfilled a GET request and the response represents the result of one or more instance manipulations. Used with delta encoding to return differences from a cached version."
+        },
+        "300": {
+          "name": "Multiple Choices",
+          "explanation": "The request has more than one possible response and the user or client should choose one. The server should include a list of available choices in the response body."
+        },
+        "301": {
+          "name": "Moved Permanently",
+          "explanation": "The URL of the requested resource has been changed permanently and all future requests should use the new URL. Search engines will update their indexes to the new URL."
+        },
+        "302": {
+          "name": "Found",
+          "explanation": "The requested resource resides temporarily under a different URL, but the client should continue using the original URL for future requests. This is a temporary redirect."
+        },
+        "303": {
+          "name": "See Other",
+          "explanation": "The server is redirecting to a different resource which should be retrieved with a GET request. Often used after POST requests to prevent duplicate submissions."
+        },
+        "304": {
+          "name": "Not Modified",
+          "explanation": "The resource has not been modified since the version specified by request headers. The client can use the cached version, saving bandwidth and improving performance."
+        },
+        "305": {
+          "name": "Use Proxy",
+          "explanation": "The requested resource must be accessed through the proxy given in the Location header. This status code is deprecated due to security concerns."
+        },
+        "307": {
+          "name": "Temporary Redirect",
+          "explanation": "The request should be repeated with another URL but future requests should still use the original URL. Unlike 302, the request method must not be changed."
+        },
+        "308": {
+          "name": "Permanent Redirect",
+          "explanation": "The request and all future requests should be repeated using another URL. Unlike 301, the request method must not be changed when redirecting."
+        },
+        "400": {
+          "name": "Bad Request",
+          "explanation": "The server cannot process the request due to client error such as malformed syntax, invalid parameters, or missing required fields. The request should not be repeated without modification."
+        },
+        "401": {
+          "name": "Unauthorized",
+          "explanation": "The request requires authentication and the client has not provided valid credentials. The client must authenticate itself to get the requested response."
+        },
+        "402": {
+          "name": "Payment Required",
+          "explanation": "Reserved for future use and originally intended for digital payment systems. Currently not widely implemented but may indicate that payment is required to access the resource."
+        },
+        "403": {
+          "name": "Forbidden",
+          "explanation": "The client does not have access rights to the content and the server is refusing to give the requested resource. Unlike 401, authentication will not help."
+        },
+        "404": {
+          "name": "Not Found",
+          "explanation": "The server can not find the requested resource and the URL is not recognized. This is one of the most common error codes on the web."
+        },
+        "405": {
+          "name": "Method Not Allowed",
+          "explanation": "The request method is known by the server but is not supported by the target resource. The response must include an Allow header with supported methods."
+        },
+        "406": {
+          "name": "Not Acceptable",
+          "explanation": "The server cannot produce a response matching the list of acceptable values defined in the request's content negotiation headers. The client's Accept headers cannot be satisfied."
+        },
+        "407": {
+          "name": "Proxy Authentication Required",
+          "explanation": "Similar to 401 but authentication is needed with a proxy server. The client must first authenticate itself with the proxy before accessing the requested resource."
+        },
+        "408": {
+          "name": "Request Timeout",
+          "explanation": "The server did not receive a complete request within the time it was prepared to wait. The client may repeat the request without modifications at any later time."
+        },
+        "409": {
+          "name": "Conflict",
+          "explanation": "The request conflicts with the current state of the server and cannot be completed. Often occurs during PUT requests when trying to update a resource that has been modified by another request."
+        },
+        "410": {
+          "name": "Gone",
+          "explanation": "The requested resource is no longer available and will not be available again. Unlike 404, this condition is expected to be permanent with no forwarding address."
+        },
+        "411": {
+          "name": "Length Required",
+          "explanation": "The server refuses to accept the request without a defined Content-Length header. The client must include the Content-Length header with the request."
+        },
+        "412": {
+          "name": "Precondition Failed",
+          "explanation": "One or more preconditions given in the request header fields evaluated to false. Used with conditional requests to ensure data consistency."
+        },
+        "413": {
+          "name": "Payload Too Large",
+          "explanation": "The request entity is larger than limits defined by the server. The server may close the connection or return a Retry-After header field."
+        },
+        "414": {
+          "name": "URI Too Long",
+          "explanation": "The URI provided was too long for the server to process. This rare condition typically occurs when GET requests contain too much data in the query string."
+        },
+        "415": {
+          "name": "Unsupported Media Type",
+          "explanation": "The media format of the requested data is not supported by the server. The request should specify a supported content type in the Content-Type header."
+        },
+        "416": {
+          "name": "Range Not Satisfiable",
+          "explanation": "The range specified by the Range header field in the request cannot be fulfilled. The requested portion of the file is not available or invalid."
+        },
+        "417": {
+          "name": "Expectation Failed",
+          "explanation": "The expectation indicated by the Expect request header field cannot be met by the server. The server cannot meet the requirements of the Expect header."
+        },
+        "418": {
+          "name": "I'm a teapot",
+          "explanation": "An April Fools' joke from 1998 RFC 2324 that has become a popular Easter egg. The server refuses to brew coffee because it is permanently a teapot."
+        },
+        "421": {
+          "name": "Misdirected Request",
+          "explanation": "The request was directed at a server that is not able to produce a response. Used when a server cannot respond to the combination of scheme and authority in the request."
+        },
+        "422": {
+          "name": "Unprocessable Entity",
+          "explanation": "The request was well-formed but contains semantic errors and cannot be processed. Often used in APIs when validation fails on request data."
+        },
+        "423": {
+          "name": "Locked",
+          "explanation": "The resource that is being accessed is locked and cannot be modified. Used primarily in WebDAV operations when a resource is locked for editing."
+        },
+        "424": {
+          "name": "Failed Dependency",
+          "explanation": "The request failed because it depended on another request that also failed. Used in WebDAV when operations depend on the success of other operations."
+        },
+        "425": {
+          "name": "Too Early",
+          "explanation": "The server is unwilling to risk processing a request that might be replayed. Used to prevent replay attacks in early data scenarios."
+        },
+        "426": {
+          "name": "Upgrade Required",
+          "explanation": "The server refuses to perform the request using the current protocol but might do so after upgrading. The server sends an Upgrade header to indicate required protocols."
+        },
+        "428": {
+          "name": "Precondition Required",
+          "explanation": "The server requires the request to be conditional to prevent lost update problems. The client should include precondition headers like If-Match or If-Unmodified-Since."
+        },
+        "429": {
+          "name": "Too Many Requests",
+          "explanation": "The client has sent too many requests in a given amount of time and is being rate limited. The response should include a Retry-After header indicating when to retry."
+        },
+        "431": {
+          "name": "Request Header Fields Too Large",
+          "explanation": "The server is unwilling to process the request because its header fields are too large. The request may be resubmitted after reducing the size of headers."
+        },
+        "451": {
+          "name": "Unavailable For Legal Reasons",
+          "explanation": "The server is denying access to the resource as a consequence of legal demand or censorship. Named after Ray Bradbury's novel Fahrenheit 451."
+        },
+        "500": {
+          "name": "Internal Server Error",
+          "explanation": "A generic error message when the server encounters an unexpected condition that prevents it from fulfilling the request. The most common server error response."
+        },
+        "501": {
+          "name": "Not Implemented",
+          "explanation": "The server does not support the functionality required to fulfill the request. The server either does not recognize the request method or lacks the ability to fulfill it."
+        },
+        "502": {
+          "name": "Bad Gateway",
+          "explanation": "The server received an invalid response from an upstream server while acting as a gateway or proxy. Often indicates problems between different servers in a chain."
+        },
+        "503": {
+          "name": "Service Unavailable",
+          "explanation": "The server is currently unavailable due to overload or maintenance. The service should become available again and may include a Retry-After header."
+        },
+        "504": {
+          "name": "Gateway Timeout",
+          "explanation": "The server did not receive a timely response from an upstream server while acting as a gateway or proxy. The upstream server failed to respond within the timeout period."
+        },
+        "505": {
+          "name": "HTTP Version Not Supported",
+          "explanation": "The server does not support the HTTP protocol version used in the request. The server should indicate which versions it does support in the response."
+        },
+        "506": {
+          "name": "Variant Also Negotiates",
+          "explanation": "The server has an internal configuration error where the chosen variant resource is configured to engage in transparent content negotiation. This creates a circular reference."
+        },
+        "507": {
+          "name": "Insufficient Storage",
+          "explanation": "The server is unable to store the representation needed to complete the request. Often used in WebDAV when the server runs out of storage space."
+        },
+        "508": {
+          "name": "Loop Detected",
+          "explanation": "The server detected an infinite loop while processing the request. Used in WebDAV when the server encounters a loop in the resource hierarchy."
+        },
+        "510": {
+          "name": "Not Extended",
+          "explanation": "Further extensions to the request are required for the server to fulfill it. The client should send additional information or use different extensions."
+        },
+        "511": {
+          "name": "Network Authentication Required",
+          "explanation": "The client needs to authenticate to gain network access. Used by captive portals to indicate that authentication is required before accessing the internet."
+        }
+   }
+}

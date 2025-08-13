@@ -1,0 +1,91 @@
+
+#page-container {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+
+#http-desc-container {
+  margin-bottom: 35px;
+}
+
+#http-desc {
+  max-width: 350px;
+  margin: 0;
+  font-size: 20px;
+  margin-left: 15px;
+}
+
+#search-and-note {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#note {
+  margin-top: 30px;
+  font-size: 20px;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+#anim-img {
+  width: 452px;
+  height: 396px;
+  border-radius: 10px;
+}
+
+#picture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.details h1 {
+  font-size: 64px;
+  font-weight: 100;
+  margin: 5px;
+}
+
+.details p {
+  font-size: 20px;
+  max-width: 368px;
+}
+
+.details h3 {
+  font-weight: 100;
+  margin: 0;
+}
+
+#learn-more {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px;
+  font-size: 20px;
+  font-weight: 100;
+}
+
+footer {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 100;
+  margin: 15px;
+}
+
+footer a {
+  text-decoration: none;
+  color: aliceblue;
+}

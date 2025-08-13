@@ -1,0 +1,21 @@
+.toggle-container {
+  display: inline-flex;
+  background: #151618;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.toggle-container button {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.4s ease-in-out, color 0.4s ease-in-out;
+}
+
+.toggle-container button.active {
+  background: #fffff0;
+  color: #404040;
+}

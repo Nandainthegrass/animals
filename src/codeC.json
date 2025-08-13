@@ -1,0 +1,9 @@
+{
+  "categories": {
+    "1xx_informational" : "Informational responses indicate that the request was received and understood. The client should continue with the request or ignore if already finished.",
+    "2xx_success" : "Success responses indicate that the client's request was successfully received, understood, and accepted by the server.",
+    "3xx_redirection" : "Redirection responses indicate that further action needs to be taken by the client to complete the request, typically involving a different URL.",
+    "4xx_client_error" : "Client error responses indicate that the client seems to have made an error in the request, such as invalid syntax or unauthorized access.",
+    "5xx_server_error" : "Server error responses indicate that the server failed to fulfill a valid request due to an error on the server side."
+  }
+}

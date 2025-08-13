@@ -1,0 +1,23 @@
+#search-container {
+  display: flex;
+  gap: 5px;
+}
+
+#search {
+  width: 264px;
+  height: 52px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #fffff0;
+  outline: none;
+}
+
+#submit {
+  border-radius: 10px;
+  font-size: 20px;
+  width: 72px;
+  border: none;
+  background-color: #fffff0;
+  font-family: 'Montserrat';
+}
